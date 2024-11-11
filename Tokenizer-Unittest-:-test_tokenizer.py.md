@@ -1,7 +1,6 @@
 module/test/test/tokenizer.py 
 
 
-# TestTokenizer Unit Test Class Documentation
 
 ## Overview
 The `TestTokenizer` class is a comprehensive unit test suite for testing the functionality of the `Tokenizer` class. It verifies each core function of the `Tokenizer` class, including input validation, word tokenization, data conversion, and error handling. Using the `unittest` framework, it ensures that the `Tokenizer` behaves as expected under various scenarios, such as handling invalid input data, generating correct letter-to-angle mappings, and checking file handling. 
