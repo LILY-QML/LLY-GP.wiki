@@ -1,3 +1,4 @@
+# Welcome to the LLY‐GP WIKI
 ![GP-removebg-preview](https://github.com/user-attachments/assets/0f7ed5fc-82d4-44ab-91c3-65a7419c602a)
 
 Welcome to the wiki for **LLY-DML** – a model within the LILY Project! This wiki serves as a central resource for documentation, theoretical background, application cases, and research topics related to the LLY-DML model.
